@@ -28,15 +28,15 @@
 
 <div align="center">
 <p align="center">
-  <a target="_blank" href="https://wa.me/989128048604">
+  <a href="https://wa.me/989128048604" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/WhatsApp-Message-blue?logo=whatsapp&labelColor=4AC959&logoColor=fff&style=plastic" alt="WhatsApp" />
   </a>
   &nbsp;&nbsp;
-  <a target="_blank" href="https://t.me/armin_babaei">
+  <a href="https://t.me/armin_babaei" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Telegram-Message-673f99?logo=telegram&labelColor=3BB2F0&logoColor=fff&style=plastic" alt="Telegram" />
   </a>
   &nbsp;&nbsp;
-  <a target="_blank" href="https://arminbabaei.ir/">
+  <a href="https://arminbabaei.ir" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-View-1c5c2d?logo=zincsearch&labelColor=868c07&logoColor=fff&style=plastic" alt="Portfolio" />
   </a>
 </p>
